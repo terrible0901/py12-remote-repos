@@ -22,5 +22,13 @@ def macro ():
     return render_template('macro.html')
 
 
+
+@app.route("/filter")
+def filter ():
+    age = 20
+    colors = ['r', 'g', 'b']
+    return render_template('filter.html', age=age, colors=colors)
+
+
 if __name__ == '__main__' :
     app.run('0.0.0.0', 80, True)
