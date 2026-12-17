@@ -16,6 +16,11 @@ def component ():
 def extends ():
     return render_template('extends.html')
 
+# マクロ
+@app.route("/macro")
+def macro ():
+    return render_template('macro.html')
+
 
 if __name__ == '__main__' :
     app.run('0.0.0.0', 80, True)
