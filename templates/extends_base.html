@@ -6,6 +6,19 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>extends_base</h1>
+    <h1>extends</h1>
+    <p>
+        ベースのページレイアウトを継承し、書き換えが必要な部分を継承先で定義する。
+    </p>
+    <header>
+        ヘッダー
+    </header>
+    <div>
+        {% block content %}
+        {% endblock %}
+    </div>
+    <footer>
+        フッター
+    </footer>
 </body>
 </html>
