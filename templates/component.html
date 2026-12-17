@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>component</h1>
+    <p>
+        webページの構成要素を一つの部品と見做したとき、その部品の事
+    </p>
+    {# includeでコンポーネントを持ってこれる #}
+    {% include 'component_nav.html' %}
+
+    {# withでコンポーネントにデータを受け渡せる #}
+    {% with id=123, name='abc' %}
+        {% include 'component_dynamic.html' %}
+    {% endwith %}
+</body>
+</html>
